@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --color-paper: #f4efe3;
+  --color-ink: #2b2a30;
+}
+
+html, body, #root { height: 100%; }
+body { background: #e7e1d3; color: #2b2a30; }
+
+input[type="range"] {
+  -webkit-appearance: none; appearance: none; background: transparent; width: 100%; height: 18px;
+}
+input[type="range"]::-webkit-slider-runnable-track { height: 3px; background: #c9c0ad; border-radius: 2px; }
+input[type="range"]::-moz-range-track { height: 3px; background: #c9c0ad; border-radius: 2px; }
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 13px; height: 13px; border-radius: 50%; background: #2b2a30; margin-top: -5px; border: 2px solid #f4efe3;
+}
+input[type="range"]::-moz-range-thumb { width: 11px; height: 11px; border-radius: 50%; background: #2b2a30; border: 2px solid #f4efe3; }
+
+.scroll-thin { scrollbar-width: thin; scrollbar-color: #c9c0ad transparent; }
